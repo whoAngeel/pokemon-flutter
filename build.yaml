@@ -1,0 +1,14 @@
+targets:
+  $default:
+    builders:
+      riverpod_generator:
+        options:
+          output: lib/generated_providers.dart
+          watch: true
+          keep_alive: true
+          clean_generated: true
+          clean_invalidated: true
+          clean_unreferenced: true
+          clean_unused: true
+          clean_unused_imports: true
+          clean_unused_imports_as_prefixes: true
